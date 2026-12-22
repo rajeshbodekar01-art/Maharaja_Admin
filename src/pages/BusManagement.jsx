@@ -36,7 +36,7 @@ const BusManagement = () => {
             try {
                 await api.delete(`/buses/${id}`);
                 fetchBuses();
-            } catch ( ) {
+            } catch  {
                 alert('Failed to delete bus');
             }
         }
